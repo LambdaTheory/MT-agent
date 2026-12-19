@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:eaee127678b4fd896da945329a9c2af989e1e41b9ba314f2239ad2c9a501294f",
+  "claims": [
+    {
+      "id": "claim_3a57632b7d0440e7b9a75cb7fd6f23c2",
+      "statement": "生产飞书入口是 SDK 长连接，HTTP callback 保留兼容；SDK 启动时装配 LLM provider、审计 logger 和审批白名单，再注入 Bot。",
+      "evidence": [
+        {
+          "resource": "repo://AGENT.md#L288-L296",
+          "version": "repo-lines-v1:sha256:1c541779da79b2b3c1dff05caa7ebf5383473950db693438e4e2c04f9c885c02:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGI4MGMzNTQ2YzY2OWMyMzdmZjExZmM2ZDI5YzVhNzM1Y2M0YWE4YTYyN2E2MzBkMTJjMTc1NDY3OGI2NWQ3OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjdhYzljYTg2N2FmY2RiZTJlNjA0NmQwZjBmZmUxYWVkYTk5MDQ3NGE3ZWEyYTNhMGVjNzM3MjhmYWM5NWEwNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjExMDUxN2Y5OWI2ZjYyYjdhYWIzMTAyYzBiNWJkYjk0NzY5ZTJmMTI2NTQ4OWQ5ZTEzYzllNzYzOGYzNzRkYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2Q2NmI2YTI0MTA3NjhhOTAzN2U2MmVkZWVlYWRjYTAzMjhhNzExMWUyMjNmMDQyNTFmOWYxMDcwNzYwNjU2MiJ9"
+        },
+        {
+          "resource": "repo://src/cli/feishuBotSdk.ts#L28-L52",
+          "version": "repo-lines-v1:sha256:2f24d4eb12ceec10f3998df97f7717f5a4168e0da5cf024e06b89ab119f16ad1:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg3Y2I4NDY2YzUyYzBmZWYwYjI3OWY4YWNkNWQwNGJjZTZmZWE1ZTk0MGUyNmRjMDlkYTU0MDRlYmY0Yzc0NGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYwOGI2OWIxMjMxZTc1MDMzNWQ5ZGQxZjc5ZDc4NmVjOGQzMjEzZTQ2MDRmMzRhMGExMmRjZTRjMDM0ZTBlYTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUyMjE2NTA4NzkyOWMyNzczNjY2ZWMxOTFiZDFjMzE1YzMzNmIzNWQ3ZDgzZTRhZGUzNjNiY2VjNmQyMWVlZTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA0ZmQwMWRlZTEyZjAxNmYwYmNmMzM3YzM1ZTQzMTcyNGY4ZDcyZmYwNzhjNjhjZTBiZjJmMGUxMWI2YmI4ZTkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8e31c1c40c1d49df8cf9056264ac73ad",
+      "statement": "LLM 只负责选择已注册工具、组装多步计划和抽取参数；数据读取、审批卡生成与执行由本地代码完成，商品写操作与日报生成/刷新需要确认。",
+      "evidence": [
+        {
+          "resource": "repo://docs/llm-agent-runtime.md#L3-L7",
+          "version": "repo-lines-v1:sha256:8c6c3b35c7df251ddb2f7b9dccd820b6589887466bde085b57119c1793d71763:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzNhMmQzOWQ5NDAzZmEwMzYwZDE0YzZkZmM4NmQ3NTIzMTRmOWU4MmU1NmRlODNlMGFmNjJlNjBkNmU1NDk2MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGVhM2NiYmQyNjA0NmFjMjYwMmVlYTRlNzQzYTBmZWI2Y2ZiYjdmNGVhNzZjNzIyNWY5NDdjZmIyNTE5NGE4YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGYzYzg1NzkwNzUxOWU5OGY4OTI0MTBlNTY2YThkZDI1MmZmMzE0YTNmMDMxYzYxZWI1NTdkMzU3NjExMDc5ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTA4ZjNmYWM4OWJjZTNlOTk3YmVmYmZlYzUyZDVhODYyYTdhODRhNzVkMmE4MjQ4NzE0MDQzMWQwYmE0MGQ1MCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_02c90a643de14b2fa48d4b0ae69e1969",
+      "statement": "工具的 schema、风险等级、确认要求和 plannerVisible 在 toolRegistry 单一声明，planner 只暴露 plannerVisible 不为 false 的工具，执行前仍按同一 schema 校验。",
+      "evidence": [
+        {
+          "resource": "repo://src/agentRuntime/planner.ts#L202-L221",
+          "version": "repo-lines-v1:sha256:a20958c89638fe401823291e5dab437f83061aff9cd43f51e303c260fa0a69bf:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRhZGEzYmJiMDQ0MjcxMDQyMGFkZGQ3ZDY1Yjk5MmRkNDNiNzYxODQ1MDdmMTgxNzU5NWU0OGVjOWEwMTg3NDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxNzU0ZGQwYTdlYjQxY2NiOWYxNTM4NGI3MTQ0NmM5YjcwMmIzMjg5YTg4N2RmOWIwZThmNGVmODc0MWM3MzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ4NGEyMDVkNzc0MWMzYzk5YzNhODAxNWRmMTNjZjk5YjNmMTAyMTVlMGNmZjk2Njk1OTM5MDE1ZWMzOTUxZWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdhYTU1ZTYxOGFkMTA3ZGY5ZmZiN2RjZDgwNzI3Yzg4MDA5NmQ5YmFjMDQ5Mjk5MDBmNGU5MTdiNDkzY2IzZTYifQ"
+        },
+        {
+          "resource": "repo://src/agentRuntime/toolRegistry.ts#L1077-L1100",
+          "version": "repo-lines-v1:sha256:27cf0ae5dd887f73eadea1d865bc3eed3b68fbd601f68c4853496b948bbb4c6b:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI4M2VhM2VmMWM0ZGMyNjRmNDI4ZWE5ZDUyMjI1NTY0OTdkMjZmMjVhNDU5Mzc4NzQzNzRiYTJkYjIxZTU0OTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM3MDg5YTQ2MWY5NjEzMjNjN2Y5MGZhODVjYWI1YjIyMDc3YTZhNGY2N2M5ZTYzMTc4OTkwMWY3NzMzODA2OTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJkYjE0MzFmNTk0YjdlZmU5MTI4YTc2MDM3YzdjMGRmYmIxNjZmOTg0NzY1NjI4MTdkMjlmY2E0MTMwOTRkOTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdhZjQ4ZDNkOWM3MWJlNjczYzliZDVmNjlmYWIyYzY1NjVjYzI5YTk4NzQwNmY5YWMwNjgxN2Q1MTE2NmZhYzAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6cece966acb94f41a3ac0b4c10d92c2b",
+      "statement": "失活刷新执行、托管冲突清理执行、批量改价 apply 等高风险工具是 plannerVisible false 的隐藏工具，只能由已持久化 plan 或 requestRef 加确认卡触发，不能作为 continuation 后续步骤。",
+      "evidence": [
+        {
+          "resource": "repo://docs/llm-agent-runtime.md#L19-L19",
+          "version": "repo-lines-v1:sha256:88c270dd85d8497a45a189ac2ac237caafb2f876df23bdae1972b4bb01146dff:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODhjMjcwZGQ4NWQ4NDk3YTQ1YTE4OWFjMmFjMjM3Y2FhZmIyZjg3NmRmMjNiZGFlMTk3MmI0YmIwMTE0NmRmZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODhjMjcwZGQ4NWQ4NDk3YTQ1YTE4OWFjMmFjMjM3Y2FhZmIyZjg3NmRmMjNiZGFlMTk3MmI0YmIwMTE0NmRmZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGM4MjNjNmJmOGQ0YzYyMzVkOTVmNDkxYzI4ODE0YWRmZjQwODA1YmIzYWY4YWFiY2I0MTIzNjYwODc4ODQxZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjkyN2YyYTQwNjcwY2QzMTk2NTRhZDk5ZDFkNGEzMWNjOTRiYTY2Yjc5ZjlhZTJmMWFmMTIwZDk4NWJiNjMyMSJ9"
+        },
+        {
+          "resource": "repo://src/agentRuntime/toolRegistry.ts#L1374-L1410",
+          "version": "repo-lines-v1:sha256:91f6ad11b08cbdc206c80c6c7275ff7f5bc5ea111e218346cf9d34ea45f0c95d:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk3M2FiYzUxZmQ4YjA0ZGFiOWY4YTBmMmEzMjBmNDVlMDFmZWJlNzc2ZTViYTZjNTk4NWZjYjEzMWUwMTUyOTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU1ZWUyMjk2YzBjYjdkYjVlZDZjOWFkMjYxNGVlM2RjODU5YTg2ZjQwMjE5NDBlODMwMWYxMTExZGI0Zjk2MzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE5MTJjMGVkODVjZDA2ODM1ODBlY2MyY2NmOWJiM2MxMzU3MDQ4MGVhZWVmM2YwMzgxYWU4NDk2NGI3YmYxNTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ2NDIwN2FjZThkYmQ4OWEyNzBjMzMwMzllNWNiZGRkZWY2MDk0YzRmYTQ3YmE4NWUwYjRjOGJlZTAzZDIyMTAifQ"
+        },
+        {
+          "resource": "repo://src/feishuBot/agentToolExecutor.ts#L4113-L4121",
+          "version": "repo-lines-v1:sha256:598c0f9dc78745f894e40072ce9ef1c496ca0c3a3c840c9ca59d054e8fd97c99:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDBiMDU0NGFkNjQyOTQyOWM4MmY0MjVkMzJiNTRkYzRhMzAwOTgwNTRlZmM1ZWE2MGI5ZjYzN2E4ZWM5NmFkNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjY3ZGU5YmY5YWI4ZjJhZTJhNzc4YTNkZDFjYmNhNThkNDgyMGU3YTFhNDFkYzY3YmRjOTBlNjQwM2U1YTIxNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWRmNmI2MzVjMGZiOTJlOWU4NTAyYzQ2M2I1OTQwM2E5NWM2Zjc2NmIzODM4YzRkMTNmMWJmOTY0YzIxMDU2ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2RhMTJiYWFhMDVkNmRmZjJmZDFlYTkwMDVjNzE5MTVhMWNjODc4N2Y0ZThjZDMyYmQ2YzM0NDdkYmFhNGU4YyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_34aa966307254490a903c48a177631aa",
+      "statement": "确认卡的 confirmationKey 是请求内容的 SHA-256 前缀，解析时重新计算并比对以拒绝篡改；隐藏工具额外要求 allowHiddenTool 与有效 key。",
+      "evidence": [
+        {
+          "resource": "repo://src/agentRuntime/approvalCard.ts#L149-L173",
+          "version": "repo-lines-v1:sha256:35b9c621d77f5c845e3be29de415b5da1cbb3e2b186ff0429fe0afaf38027013:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5YjlkNGVmMjBiMTMwM2Q3Njc1NGNhNDI2ODlhOTI5MzZiMTRlZWJjMmVlNzc1YjBjNGQ4NGE2NDk2NDFiNzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ0M2E1NGEzY2E4NGZjZWM4YmY1MWMyMzM0NGM4ZjZlNzYwZTRjYjQ5ZjU1MGY3NzA2MjJkNGIxMjZjMDMxMmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZjMjA0MzU2NzhkZTZkN2JhMjNjZmEzM2EyMzc1NTIxNzI5ODEwZjJjYzg0OWI2ZjUyYjgzYjk4OTBjNzY1YWMifQ"
+        },
+        {
+          "resource": "repo://src/agentRuntime/approvalCard.ts#L247-L264",
+          "version": "repo-lines-v1:sha256:67e5f4566f2575ec8486ff9d02ff4cc57ed94bca97c8606f739659c23fe3d37b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMyYTUxMWViN2MzNDYzNWVlZDBkYzZkNDc2M2QxZDRkOWU0Y2ZjZWNjMjcyODVkMDEyNjRhYTViN2E5ZDJjZDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgwMGZlZTA0Nzk5YzI2ZDFmNDk0ZmNjZjNlNTcyZjg4OGQ4OGZhMTQ0YWMwYjMzMDk2OTM2MzgyZjEwMTZjMmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYxYTBkYmE2YTI1OGIyYzljOTg5OGZkM2FjZjMxMDY1MDI2YWRjMjIwZTgwZGYxMzI1NWJlZmJiMDY0Y2YyMGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4930bef9899e463baca609f097b56566",
+      "statement": "中央执行器目前是约 4300 行的 switch；已形成的演进顺序是先做 executor registry 收口，再逐步迁移只读与高风险写工具。",
+      "evidence": [
+        {
+          "resource": "repo://AGENT.md#L36-L46",
+          "version": "repo-lines-v1:sha256:e80456b71d1835a7a95a8d05348f78df2e7970b0c03850a274a6ea31671d5030:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmZTZjNjViNGJmOTZhNDQzNzM1YWI5ODU2YzBiNGZmMDVlYTkyNmMzOGQ3NmZkMDBhOTA1NTVlNWVmODA0ZWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAyOTdiN2Y0YTY3NTNiYmJjZGNjMTU0NDUyZThkMWY1MGU0MTk0NjRkYzI1Y2M3N2NjZTExMGYxYmU4ZmI0ZDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI2MTQyMWRiNTBjNDg1MmE3YjNjM2Y5NWZiNjIwODdlMzU0YjAzZDZkYzRiY2Y3NWQ1YjlhZDljNTFmNzdjZjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI0MTFlNmVlMmViOTBhYWZkYzliY2ZkNjdhNzVmNzI5M2Y0ZmM2ZDhjMDE2YmViY2U0ZjZjMjY5NjExNzcxMWUifQ"
+        },
+        {
+          "resource": "repo://src/feishuBot/agentToolExecutor.ts#L3714-L3751",
+          "version": "repo-lines-v1:sha256:04ff26be3ec46940dbe824b5e7f936900b1b89d8d39bcda9e9a0e49c7b84acaf:eyJzZWxlY3RlZExpbmVDb3VudCI6MzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU0MzFjYzA3MDFmN2RhMGUyMTdlMGFiYWFmMGE5YmVhNzcxY2UzMzg1NWVlY2EwOTY0MWUwMzg4NTNmMWJmZmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAyMjQwOWY0MTRlYTQwMGEzYzRjOTFmODliNWYzYTllODYxNDhhMDk1Nzk1MjcwNDEzMzc0OTkyMWY4ZDg3NGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMwYWVlMzZjZmFkZDMzNmNmMzEwNDNiYjAxY2JhYjY3MDc3YWRkZDRhMjRmMWI3NmEzNjcxMWFhMzQyYjYyZDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM0OTllZGE1NWExYjU5MDg3MDhlNjViMWY1MzcxNWM2YTkwNDJkMzJjOWQxZGQ4ZDdmMThhMzE0NTJkYjVmOGIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_759519b9dc1d40668440ad04e3dea2bc",
+      "statement": "Daily Mission 只有 collect、plan、approval 骨架，审批闭环仍有高优先级缺口，在修复与回归完成前不建议接入真实运营写操作。",
+      "evidence": [
+        {
+          "resource": "repo://AGENT.md#L424-L424",
+          "version": "repo-lines-v1:sha256:13ffc3220613ac250e9f0ff05517b51d0b8310c7c678c40db0dc10b9052a4a4d:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTNmZmMzMjIwNjEzYWMyNTBlOWYwZmYwNTUxN2I1MWQwYjgzMTBjN2M2NzhjNDBkYjBkYzEwYjkwNTJhNGE0ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTNmZmMzMjIwNjEzYWMyNTBlOWYwZmYwNTUxN2I1MWQwYjgzMTBjN2M2NzhjNDBkYjBkYzEwYjkwNTJhNGE0ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzJjOGM1Njg5MGMyY2UxNjE5OWYwNmFjM2Y0OWM3ZDUwMzY2ZWM0OGM2MTZiMGJhNzUxZWUyYWYzNTVmNDY0NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTkwYmQzYTViZTYyNjAyMWU1MDM2MzVlZmUyZDEzNjM3NTA5ODA2MDI2ZTMwNTM3OWI5NGNkNzBiMzIwNzllYSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-19T17:52:54.740Z"
+  }
+}

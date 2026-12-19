@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:f65f110fb157fc94483d94ec84a57f4ae587aaa972ab86d2ce495c62d4e93414",
+  "claims": [
+    {
+      "id": "claim_351ac4b806634029ac4e0db1b3077d3a",
+      "statement": "PM2 定义两个进程：mt-feishu-bot 在仓库根目录以 tsx 运行 src/cli/feishuBotSdk.ts，mt-rental-price-agent 在 vendor 目录运行 playwright-runner.js daemon start --port=9223。",
+      "evidence": [
+        {
+          "resource": "repo://ecosystem.config.cjs#L6-L45",
+          "version": "repo-lines-v1:sha256:2a4137079cb222a51af0c47c1cd6efd49b4a901613068a8126acfb0151d2fc5a:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFjZTcxZTkwNjA4NTcyZmQ5MjlhZDE1YzU2ZjlhZGIyNjAyNTVhMGEzZDg0MGI1ZDM3ZjhmZDAyOGUxOGI0MzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNlYWE0OWFlYzQyZjJiN2E4YzlmZjdmMmI0M2IzMDM3Nzc4Y2JjZDI3OWQ2MjU1ZTJlNWM0NjcyYWEzZDA5MTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIwYzVkYzM2NzgxMWVkNjVmZTNmNzRiOGE4MjNmMTk4ZjVhNDNiNzMzYzMwOTExNGZhYzYxMGRiY2UzY2JlNDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJmZTExYTcxMmI4YzczYzA5N2U4YTFmMGFjYmE5YzQyMjYxNWMzYjllZTc3ZjdhNzBiMTZhZGYxMTk3MTNlMGQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_dc5fb8186578470faa7b10a8fa7c3644",
+      "statement": "项目使用 ES2022、NodeNext、strict 的 TypeScript 配置，构建输出到 dist；build 执行 tsc，test 执行 vitest run。",
+      "evidence": [
+        {
+          "resource": "repo://package.json#L58-L59",
+          "version": "repo-lines-v1:sha256:1179b010eeb8419fcb59b497ad41af52450b6974332f0524a3cfe3543c5262e2:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzc2NWI5NmFmYmVjMWM3YjI3ZTJiZGMxM2FkN2I0NGNiYzg0NjRiZGQ2ZjY3NTU4ZDc0YmRhNmRmYjhjMzc2ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzYxNjZkYmRjNGI1NWRlZGQ4OGMwYWNkNjRmMTFjODNhYmRlZTZmNGU3NDRiN2RlZWE0MDBjODQwYjBkNGVkYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzM4NGVlODc1MWVkNzgxNjZmNzQxNDIwOTk1ZmRmMDg5Y2YxNTJhOTM0MjhlNjE2MjlkOThiMmM0Y2JjNjcwMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2EzNzQ0OTBlYjg3NTY5ODU0MmE4MjJjN2FjODk1NmIyMzA1NGY1YjRkNDg5YzJhOWQzZGNmODU1YTFhNzNlZCJ9"
+        },
+        {
+          "resource": "repo://tsconfig.json#L1-L15",
+          "version": "repo-lines-v1:sha256:299202261aba1cecadba2b99b9e6d3d2d1f8767821083d21e29c0afb1a0ebd96:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgzZWFlN2U2YTRkM2M3MWJjYzk2MzI4YzUxOWZiYTI5NDFlZTQ4Njk2OGE2ZDYzMjJmYjA4Y2ViNDRlM2VmZDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNmYmY1NmEwOGZjMTIxNTJlZGQ0NjVhNzgwYzk3NjQ3NDg5Nzc0NWUyMzBiOGU5OTAxMTY1NjM2NWM4YjNlMDYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5880b56513a54fb9a866a2248e92982c",
+      "statement": "环境变量按飞书应用、飞书 Bot、LLM、输出与外挂技能、外部业务接口、Audit Logger 分组；.env、浏览器 profile 和敏感输出不得提交。",
+      "evidence": [
+        {
+          "resource": "repo://AGENT.md#L868-L887",
+          "version": "repo-lines-v1:sha256:be50931e9ee966fb063ff87016c0fc6e643dd68c7cb8371c8ccc78635afa2e01:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkxNDRhYmExOGQ1OGUwOGMwMTgyNzA1MmMyMzc0NDdlMTBlYzgyZWQwZmViNDdmZmQxYjA2ZDAwNmIyYTZmNzciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIwNjg1ZmM3MWNjOGY3MTVmYzNlODc2ZTdlZWRhNzkyMzYyZjE2MDVlM2EwM2JiYjUzNzZmYTMxY2JhMTkzYmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgzZTBkZWY4NzU1MDBhNGNkZDJmZjE5ZmY4NzE4ZWY3MjBlMWY3YjE0OWExNDRiNmJiMWQ3ZDI0MTZiZmUzODciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgzZTBkZWY4NzU1MDBhNGNkZDJmZjE5ZmY4NzE4ZWY3MjBlMWY3YjE0OWExNDRiNmJiMWQ3ZDI0MTZiZmUzODcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ff5bc3450d8e4cb6b5e216ffb32aa60f",
+      "statement": "默认 outputDir 为 output：日报按运行日期写入 output/<runDate>，生命周期与 daemon 快照写入 output/state，审计产物写入 output/audit 的 raw JSONL、retry queue、isolate 和 replay lease。",
+      "evidence": [
+        {
+          "resource": "repo://src/audit/storage.ts#L118-L132",
+          "version": "repo-lines-v1:sha256:f764dabf1ecdc187658462f3a4a46eb89540e9d30101eff08e7f19d5126f2572:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJmZmFiYzNiMzEzYzBkYTc5NTE4MWM2MzIzMzVmNWU3MDkxNzQxY2U5NTI2YzMxMWQ0NTNhOTQ0ZDI1YmEzMzgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRlMzYxYWNiNDk5ODY2YTI1MjQ5YTFjMWM5NTNiNWMzMGNkYjBkNDVkMTI5MjExYWY0ZTJlYmU4MWI4MjcwYWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgyMGI1ZTJiNDhkNmFkNWYwMzFjNDRiMDJkOTc0NzAwYjU5MjlkNzEwZWY0NmQ5M2NkMDBhNjc1ZmQzZTc2MmIifQ"
+        },
+        {
+          "resource": "repo://src/publicTraffic/paths.ts#L29-L67",
+          "version": "repo-lines-v1:sha256:d0f7a520b01ff096331864a6f91bb3e5de08412103d028e35bf7f32689269af8:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3N2M0ZDAwMjcwNDQ1NzA1YzcxMjlmYzM1MGE2YTE0YmNlMjUyZDVmZjA4MTUwNzE3NTkwYWQzYWZlOTdiMjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZhZTg1MjI2YTQyZWZhOGJhMmNjZjM5MTA3N2NiOWYxNGQxZTBlYWY3MDcxOGMyMWFkNjc3MTIzMTE3ZWI2YzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJlZDUxYjA2OGNhOTIzNmY4NzA4ZmEyN2I0ZDM1ZjMyMjYxNGQ3MDU3NDZmODg3ZTRiMTRhZjI5YTQxYjY5NGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYzMDI0MWI2NjUzMThlNTg4ODk4NmZhYzQ5MWY2ZWY1NTA4YjYwMGFlYmM0YjliN2M2NWQzYTM1MzA0MDI1MTMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d70681dc979f4eacbce8fbbd689c21aa",
+      "statement": "审计关闭时序要求 ingest 750ms 小于 flush 1500ms 小于 PM2 kill_timeout 3000ms，避免进程提前退出截断审计。",
+      "evidence": [
+        {
+          "resource": "repo://AGENT.md#L504-L504",
+          "version": "repo-lines-v1:sha256:821df45bf4585af3a9fb7cd42748c369a7717735d62dee684448e49e0872f90f:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODIxZGY0NWJmNDU4NWFmM2E5ZmI3Y2Q0Mjc0OGMzNjlhNzcxNzczNWQ2MmRlZTY4NDQ0OGU0OWUwODcyZjkwZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODIxZGY0NWJmNDU4NWFmM2E5ZmI3Y2Q0Mjc0OGMzNjlhNzcxNzczNWQ2MmRlZTY4NDQ0OGU0OWUwODcyZjkwZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2JlZjBiNTRlMDQzOGEzNTk0ZTg4NTJiOWRjM2MyMDExMGVmNWExZDA0NGVmZDAzMTBhZjI4NzU0MzliYjgzZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDJlN2JiNTUyOGFkYTZjNTc3MzE2ZjgyNGU1ZGY3NjMwMzI3YjM4OWNmMzJjZTBjNjZiYWYzMzE4YjNmMDg0YiJ9"
+        },
+        {
+          "resource": "repo://ecosystem.config.cjs#L17-L17",
+          "version": "repo-lines-v1:sha256:1909b4eaf260b7bfa113c78e14ed40dcf9d8f28ac06d71cea63529cef7711575:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTkwOWI0ZWFmMjYwYjdiZmExMTNjNzhlMTRlZDQwZGNmOWQ4ZjI4YWMwNmQ3MWNlYTYzNTI5Y2VmNzcxMTU3NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTkwOWI0ZWFmMjYwYjdiZmExMTNjNzhlMTRlZDQwZGNmOWQ4ZjI4YWMwNmQ3MWNlYTYzNTI5Y2VmNzcxMTU3NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmM1Njc2YjM4NTEzNmQ0MmE0OWVkMDhmYzg0MDRlMTYyMmRkMjI3ODAyMDA0YjRmMTk0NGUyODQzZWQ4MTQwMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWE2YWQ3ODdjZTMwOTJmOTBlZjY1Njk0NGUxZDhiMjY4YTNhMzA2YmJhMmMyNzljZmViOTEwZDQ4MmFjYzM3NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_e351a3db24764184be2cbc144f5576fd",
+      "statement": "GET /health 在整体 fail 时返回 503，否则 200；checkHealth 聚合进程、配置、输出目录、最新日报、state 文件、daemon catalog 和租赁 daemon 七类检查。",
+      "evidence": [
+        {
+          "resource": "repo://src/feishuBot/server.ts#L1192-L1196",
+          "version": "repo-lines-v1:sha256:5ddec71ffaa2ca4f6fafaecab55e24c4f49037e57dd8f6b8b132f73f2e4398d3:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjQwNzljMWQxN2VlYWRlNTkxOWUyMjUwNjdhN2ViNWMxNGVkZDU4YWFhZjczYjgyYWI5YTg2ZGY5OTBhNTk2ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTQxOWE2ZGNjMDRlMjEzYTNjN2E3N2E0NTZiMDFlNzZkMWVmNzhjZDAwYmJlYzFkOGY4MTQ1OGZlOTNlZGM1NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTQ0NzdmYzQ5MDBhZTZkYmEwMWZhZTQwMjM0OGYyNjQ5MTk0NjRlZDM2N2NlMTA3NjY1MjJhNTY4ZjUxNWVjYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjJkYjE5ZmU3ZjRkNDk0NDA1MThmNGI0YWNmZGIxOGUxYThiY2JkZjUyN2U3MDA2MDdkNDU1YzRlYjhhMmFkOSJ9"
+        },
+        {
+          "resource": "repo://src/health/healthService.ts#L126-L148",
+          "version": "repo-lines-v1:sha256:b14e8220c0e7373e612838ff4fc0ae6d02ff7c446508c91b96dd894904f43411:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM2NmE4NzI3NTU5MmU0ZDE1MTg0YWVhYjA0ZmIxY2JlMTM3NWI2MmE4YWUzZTZmZjRlMzJmMjYzYTBiYzM5NmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVkMjgxZTE4Y2JiYjMyZTQ5YjdjYTE5ZjVmMTMyMDUxNWZhODMxODhiZTc4NDQ1M2Y0Yzk4NDA1MGZkMDIyZmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE2YTQzYmQ2NTJlMmY5MjU0NzM5Y2I1ZTZiNWRjMjA1MWVjZjNmNWI5MjJiOThkNDM2YWM0ZTAyZTQxNzgwNjkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a09721aa29214964a9031dad4e230887",
+      "statement": "健康检查的租赁 daemon ping 默认 1500ms 超时，daemon 异常或不可达只产生 warn/fail，不执行任何写操作。",
+      "evidence": [
+        {
+          "resource": "repo://src/health/healthService.ts#L104-L118",
+          "version": "repo-lines-v1:sha256:f7d06c1662a0eda44611737c52ad1d407df9fdb8067367e2d476cbfc346f5ebd:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ0MzE1MTI4NzQyYjhjOGFkN2MwNWQ0NmZjNjlmMzVkOTMxOWU4NzNlMmNkMjIxNzVjMGEzMzcxMjNhMGI1ZTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ0N2YyMjAzZGUzYWNhNjVhNjVhNjFmYjU3MmVmOTRkMTA5YzQ3OWZiNDQzMjZkMThhZWEzNGU2YjhiNTM5YjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc1OWY0OTIzODNiNjcyNTc5NDI2ZTIzZDJmOWJjZDNkOTVjOGMzMTk1OGY1MmNiMDBlODFjY2NmYTU3YmIxMTkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_697031d160e647e6baac825cc3bd2b5c",
+      "statement": "PM2 重启、真实消息、真实抓取、daemon 启停和写操作都有外部副作用，仅在明确授权后执行；测试通过不等同于生产可用。",
+      "evidence": [
+        {
+          "resource": "repo://AGENT.md#L767-L767",
+          "version": "repo-lines-v1:sha256:48596866078c492a1234216aef72885781b82f689e9870c61151f2e82830e6d1:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg1OTY4NjYwNzhjNDkyYTEyMzQyMTZhZWY3Mjg4NTc4MWI4MmY2ODllOTg3MGM2MTE1MWYyZTgyODMwZTZkMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg1OTY4NjYwNzhjNDkyYTEyMzQyMTZhZWY3Mjg4NTc4MWI4MmY2ODllOTg3MGM2MTE1MWYyZTgyODMwZTZkMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDc1ZjYzYmQ1ODRiM2YyMWY0ZWJhYTVjNWNmN2JmN2E5MDg1MGZiNDAwYzRmZGQyOTFhODBmNmFiY2IxMzVkMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmI5Yjk0NDZkMjk2MjA5YjkxNjRmZjlkMzAyYWIxNGFhYmI3ZjVmNzc2Mjk1MjU0MTllNzQ3NjE5NmZlOWM3YSJ9"
+        },
+        {
+          "resource": "repo://AGENT.md#L864-L864",
+          "version": "repo-lines-v1:sha256:b75a42ffcd6c9539249e9a8f06f760e067d062786694d81f035751aa71fe94d5:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjc1YTQyZmZjZDZjOTUzOTI0OWU5YThmMDZmNzYwZTA2N2QwNjI3ODY2OTRkODFmMDM1NzUxYWE3MWZlOTRkNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjc1YTQyZmZjZDZjOTUzOTI0OWU5YThmMDZmNzYwZTA2N2QwNjI3ODY2OTRkODFmMDM1NzUxYWE3MWZlOTRkNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDUwMDY4MGJjYmVlNzMwMmVkMWFiNGVkMzQ5MDllNWZiMjc3MzMyMDk2YmExZGE2NzMzNDQxOGI2YmNmMjI2MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODNlMGRlZjg3NTUwMGE0Y2RkMmZmMTlmZjg3MThlZjcyMGUxZjdiMTQ5YTE0NGI2YmIxZDdkMjQxNmJmZTM4NyJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-19T17:52:54.740Z"
+  }
+}

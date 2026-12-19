@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:af40e9c4fdd384621e54cdf05c8ee03f71e2c9454104125ced47886aa7783c8d",
+  "claims": [
+    {
+      "id": "claim_e1d918da3ef44db8a4647f4f5a275b80",
+      "statement": "基础验证是 npm run build（tsc -p tsconfig.json）加 npx vitest run --dir tests；Vitest 使用 Node 环境。",
+      "evidence": [
+        {
+          "resource": "repo://AGENT.md#L802-L813",
+          "version": "repo-lines-v1:sha256:9ab2b189ddbe99a2eff65b339eca7edd12e5da73a24dbd8fa0f330152211ee56:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk4YTE4NDM5NTgzNzQwYjc3MjEyNDYwMDgzMDVhYTcyMTdiMGEyMTZkZGU2OWMzYjMyNDQzYmQzNTYxMTkxNGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNkNzkxY2ZjMzA1YjY2OGRhMDY5YTI1NTdkYzZjYTY0NjFkNDMwZjZmNDUwMWY2OTk4ODFkNDhhNTA2YjRmNjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgzZTBkZWY4NzU1MDBhNGNkZDJmZjE5ZmY4NzE4ZWY3MjBlMWY3YjE0OWExNDRiNmJiMWQ3ZDI0MTZiZmUzODciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ3N2RhOTI5MzM4MDJhYjQxY2Q1NWJkNTU4OTVlOGVlZTkzODE5MGI3MTRhMTJiMGFhOGM0YTkwODkyODdjYzkifQ"
+        },
+        {
+          "resource": "repo://package.json#L58-L59",
+          "version": "repo-lines-v1:sha256:1179b010eeb8419fcb59b497ad41af52450b6974332f0524a3cfe3543c5262e2:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzc2NWI5NmFmYmVjMWM3YjI3ZTJiZGMxM2FkN2I0NGNiYzg0NjRiZGQ2ZjY3NTU4ZDc0YmRhNmRmYjhjMzc2ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzYxNjZkYmRjNGI1NWRlZGQ4OGMwYWNkNjRmMTFjODNhYmRlZTZmNGU3NDRiN2RlZWE0MDBjODQwYjBkNGVkYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzM4NGVlODc1MWVkNzgxNjZmNzQxNDIwOTk1ZmRmMDg5Y2YxNTJhOTM0MjhlNjE2MjlkOThiMmM0Y2JjNjcwMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2EzNzQ0OTBlYjg3NTY5ODU0MmE4MjJjN2FjODk1NmIyMzA1NGY1YjRkNDg5YzJhOWQzZGNmODU1YTFhNzNlZCJ9"
+        },
+        {
+          "resource": "repo://vitest.config.ts#L1-L5",
+          "version": "repo-lines-v1:sha256:feec03b17641eb904117afc5548f09c95b2f3785bf17c121f52170d2c868b424:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2E5NWNjZGFhZTM4NTYzOTJlYWFlNTcyMGUyY2IxOTBlZDI3YmM3NjYxZjUxZmI0NjhjODZkZWVlNDRhN2Q4NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTNkZGVmNzI0Nzg2YjRhZjQ1YWI3Y2FkODFkMzc3YWU1NDNiYjc4NDEyOTY1NjhmYjUyMjY5OThhZWMyMTYzNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_1eed893b3d6c4dc2a56a3722f646bc9d",
+      "statement": "仓库存在 .worktrees/ 或 .claude/worktrees/ 镜像目录时，必须用 --dir tests 限定根测试目录，避免误扫历史 worktree 测试。",
+      "evidence": [
+        {
+          "resource": "repo://AGENT.md#L812-L812",
+          "version": "repo-lines-v1:sha256:3fa6e90cc04ab48fc93220107eba856faf269b063501146754c668036539a9ee:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2ZhNmU5MGNjMDRhYjQ4ZmM5MzIyMDEwN2ViYTg1NmZhZjI2OWIwNjM1MDExNDY3NTRjNjY4MDM2NTM5YTllZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2ZhNmU5MGNjMDRhYjQ4ZmM5MzIyMDEwN2ViYTg1NmZhZjI2OWIwNjM1MDExNDY3NTRjNjY4MDM2NTM5YTllZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDYyNDgwNDZkZTNiMjJkOWY4YzQ3NmFlZjMyZWRiM2ZmOWU1MDkwZTIwMzNjZDQyOGZjZDk4OTRjZGMyMGRkZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjRiNzJhYjJlNDFkOWFkZDNhODQ4NzFlMDkyNmE2YjEzZWNhMzllNTU1ODI1NzBkMzMwM2E0ZGVhYmRjMzQzOSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b5f7fd3d57c749909c1c031a5a5bc131",
+      "statement": "仓库为飞书路由、Agent 学习、链接维护、crawler、库存快照、日报补抓和审计等模块分别列出了聚焦测试命令。",
+      "evidence": [
+        {
+          "resource": "repo://AGENT.md#L815-L827",
+          "version": "repo-lines-v1:sha256:6805ed6a1900606b8e16139e9fb820597e648de5ec001dfae958b076a0106cea:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIxOTE3NDFlMzhhMzM1NjlmMGRkYzFjMGQzNDk5MjM3MTM3YzM1Y2ZhN2MyM2VhMzEwM2I5YzZiN2YzYTVjNmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlYzU2OGVhZGRjYzQ4NDAyNmYxZTMyYWYyMmM3NWYzODUzNjJjZjJjNWMxZGQ5NjhjMDU5MmY1NzE5NTgzMzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFiNmE1NTI2NTRlZDcxZWEyY2FjNzlhODE5MjcxNzg3ZDgxYjYyOGFiZjRhODYxZGU5ODI2NmJlMzViOGU4MGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUwMjJkNGIxZDU2MzMxYjhmYjM5N2JlYjUwZmEyZDkyZGFmZTQ2Mzk1MGI3YzBkZmRiNTZlMWRkYTgxOTJjNjEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3455341387f740ac82cadb3768305dc6",
+      "statement": "验证要求按变更类型分层：纯函数/数据层至少跑对应测试加 build；写操作必须覆盖 preview、确认、拒绝、重复确认、失败与 readback/审计。",
+      "evidence": [
+        {
+          "resource": "repo://AGENT.md#L833-L842",
+          "version": "repo-lines-v1:sha256:79a22629de1222f13bfb6142a3655c7a207159b0cc129b4d7ddcfc92787bc2be:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRkNmIwZGU2OGJkMGM3MDQ1MTE3NWYxMjQ1NGZjZWIwOTA0NjE3ODcxMTlhYmJjYjNlNzczNWNlM2ZjZWQzZWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1NTAwOTllN2JhZDhjMTQ1ODgyYjUwMDhlZjI3YWNkNmI2NGZmOTBiMGJiNWU3YjYzOWRkZmRkM2E4Y2ZiYjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUxYjg3ODc1ZGY0YmFkZDk5MmViNzY3MGVmMmUzYmY3MmE0MDNkYjBlNDY3MzY2MWQxZjQ5ZDlhNmFlMDg2MDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgzZTBkZWY4NzU1MDBhNGNkZDJmZjE5ZmY4NzE4ZWY3MjBlMWY3YjE0OWExNDRiNmJiMWQ3ZDI0MTZiZmUzODcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c12304fe47d04a01a8f27612cc49f060",
+      "statement": "自然语言决策回归用例放在 tests/nl-decision-golden/，由 decisionGolden.test.ts 读取并运行；新增语义能力应同步增加 golden case。",
+      "evidence": [
+        {
+          "resource": "repo://AGENT.md#L831-L831",
+          "version": "repo-lines-v1:sha256:4255828afa82ecdfdfc11906714ba8e45777e1d8d810d5c0b10d5e3b054c1382:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDI1NTgyOGFmYTgyZWNkZmRmYzExOTA2NzE0YmE4ZTQ1Nzc3ZTFkOGQ4MTBkNWMwYjEwZDVlM2IwNTRjMTM4MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDI1NTgyOGFmYTgyZWNkZmRmYzExOTA2NzE0YmE4ZTQ1Nzc3ZTFkOGQ4MTBkNWMwYjEwZDVlM2IwNTRjMTM4MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTAyMmQ0YjFkNTYzMzFiOGZiMzk3YmViNTBmYTJkOTJkYWZlNDYzOTUwYjdjMGRmZGI1NmUxZGRhODE5MmM2MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzMwY2JiNzg3NzQyNzhhZGE0NWIyZTVkYzM1YzBkYjdmMjhmZDBjMGZkMTExOTMzMTZlMTIwZWIzNTEwYjg4NCJ9"
+        },
+        {
+          "resource": "repo://tests/decisionGolden.test.ts#L8-L16",
+          "version": "repo-lines-v1:sha256:610d481825ffff2a2850104478e4507e1ae575a910c9860afee9fd9c4410ef8c:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGY3NTU2YzA1MTA0NWVmNDAwNmJmN2ZjMDg1MDQzODg0Njc1ZjQ0YTIzNDRhN2FkYjU1YmZjZTMyMmMzOTNmMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjA4YjY5YjEyMzFlNzUwMzM1ZDlkZDFmNzlkNzg2ZWM4ZDMyMTNlNDYwNGYzNGEwYTEyZGNlNGMwMzRlMGVhMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzZhNTc5ZDYwNGRkMjQyYWJjYTZkZDI2MDViZmRlNWFlYzFkZDRhNjAwNDc0ZjMzODA4MTY4ODdiMDc5ZDU3NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTNkZGVmNzI0Nzg2YjRhZjQ1YWI3Y2FkODFkMzc3YWU1NDNiYjc4NDEyOTY1NjhmYjUyMjY5OThhZWMyMTYzNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b1804369bdd340a6b0d49722b577a099",
+      "statement": "访问页补抓后的验收必须按业务数据日读取上下文 JSON 的 date，并验证三份访问数据存在、可解析、collection.complete 为 true 且 rowCount 大于 0。",
+      "evidence": [
+        {
+          "resource": "repo://AGENT.md#L829-L829",
+          "version": "repo-lines-v1:sha256:0f3acaad96adb3de7f9cfce28e05b5f6fde5eb1256fb43863710b1717c507fa8:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGYzYWNhYWQ5NmFkYjNkZTdmOWNmY2UyOGUwNWI1ZjZmZGU1ZWIxMjU2ZmI0Mzg2MzcxMGIxNzE3YzUwN2ZhOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGYzYWNhYWQ5NmFkYjNkZTdmOWNmY2UyOGUwNWI1ZjZmZGU1ZWIxMjU2ZmI0Mzg2MzcxMGIxNzE3YzUwN2ZhOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjdhYWUxMzk3YzJhZDBkNzc0ZDE4YTIwMzYxMmI3YTBmMWRjNDc4YzBmYjA5MzFjOGQwMjQ0ZWZkMDVjMTU3NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTFiODc4NzVkZjRiYWRkOTkyZWI3NjcwZWYyZTNiZjcyYTQwM2RiMGU0NjczNjYxZDFmNDlkOWE2YWUwODYwNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b04c8d7fdd864bd19ed491f72040ec9b",
+      "statement": "功能、修复和文档治理先在独立 worktree 验证；合并前要求工作树干净、diff 只含预期文件、build 与相关测试通过，需要 PM2 生效时再单独重启并检查日志。",
+      "evidence": [
+        {
+          "resource": "repo://docs/worktree-governance.md#L98-L125",
+          "version": "repo-lines-v1:sha256:096c5e9c7bda51c52ef092bc0b5772140e43d3653b66e8d2d8f89ed442c0ad68:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIzNTRjZjE4OWQ4MjY3ZjU3ZDEwZjhlNDY1Y2I1YmQ2OGM0OTlmYTU3NDY5ODcxOTNjNTkyYWU3NGQxNmQ0OTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczNGRkMmU0Y2E4YTJiNDRkYzYzNDIwZWVlOWVmMTQ4N2U1OTMxOTA1NjY0ODBkNzgxZDIwYWZjZTNjNTM0YjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI5ZTA3MzIwODI2NWM5NjlkMzQ4ZmMyZWZiMDE5MGI1MGU3YWE2ZmRiOGU1NzI0YTY3ZDAxNTE3ZjkzYjhkYjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI1YWY3M2JjMDEwNzZmNGRmYjcyNWIxNzQ1MTA1OGE4ZjA3NjBlZjhkZjNkODY3MmI0Y2FlNzA0YmViNWNiZDUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-19T17:52:54.740Z"
+  }
+}

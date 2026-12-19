@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:1fd0b82afaa00e87d97a90027838f8eae6d7c670889f1035c63c4e0a2fec09fa",
+  "claims": [
+    {
+      "id": "claim_e6980969eeb34f108ae59208ec86c4db",
+      "statement": "公域流量日报一次运行会抓取商品总表、公域曝光、1/7/30 日访问页和订单分析，随后刷新商品 ID 映射并合并商品快照。",
+      "evidence": [
+        {
+          "resource": "repo://src/cli/publicTrafficReport.ts#L531-L560",
+          "version": "repo-lines-v1:sha256:f30212ad6bbb565c37699402ae484db3e6764a3a64147e71fd1e9a7822e9b1c8:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzYjA3MDgwYTI5MmM1MzViMzViNTk2NjJhNzc1NzRjYjkyMTlhODQyNjYyYWMzNmRjOWE3NWI1MzQ2NDFjMDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUwYzc3NWM5ZjZlZmRlMzZlOTNiYTA1YjE5YTRmYjk0ZWU1MDRlZTM1Y2E0M2M4YzE0MzExYzc2MGIwMWQ0NTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRiYTA0NzMwZDI1NTc4OWYwZWUxMmM2M2E0MTNiMTczZmJmYzcxZWNjNWM1MmJhZTc4NDk3OWE0NjAwYjkzMzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE5ZGE4N2FlOGM3NTRiYjIzNGFjMGRkOTU0ODlhNWIzNTNhNGJmOWU2NTRkYTcwMjk4ZTNlYzNkODQwZWYzMzUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d351f1b3eb1248ea906cbfd7a1382b66",
+      "statement": "日报产物按运行日期写入 output/<runDate>，生命周期与 daemon 快照写入 output/state，产物路径集中由 buildPublicTrafficPaths 定义。",
+      "evidence": [
+        {
+          "resource": "repo://src/cli/publicTrafficReport.ts#L752-L800",
+          "version": "repo-lines-v1:sha256:de12050fd0286d408e6dd8dab19cb15ad7e52c75acdbc9fdf33fa95cb2de76bb:eyJzZWxlY3RlZExpbmVDb3VudCI6NDksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVmNDhiNzMwODJhMDk5NGQ0NjY0YjhmYjYyMWRlNzdhOWNkMjg5MjQ1ZDhiNTI4ZGU4NDIyMTc2NTM2ZDcxMTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjViNTg1YTczN2YxNTg1MWU5MDU3ZDUyZWZkYzM2OWI1OWQ0ZGJiYTljYjc5MWRjMTljOTljYzQ1MjYwMWVkODkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIyYWZkMTJiZGM3ZTU3NGE4YmQxMzJhOGFkMjRhNGM4NDhhZWRjNjI5ZGQ4OGI5NGUyZjNlZGI5MGIxZGZiYzIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg0YWM2NWY4Mjg5NjEwMTc3NjgxYWZkYzEwNGFiMDYwZjUwNTA2ZTM4MzVmNTRhODUxNWM4NDhmNDgwZmM2NmEifQ"
+        },
+        {
+          "resource": "repo://src/publicTraffic/paths.ts#L29-L67",
+          "version": "repo-lines-v1:sha256:d0f7a520b01ff096331864a6f91bb3e5de08412103d028e35bf7f32689269af8:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3N2M0ZDAwMjcwNDQ1NzA1YzcxMjlmYzM1MGE2YTE0YmNlMjUyZDVmZjA4MTUwNzE3NTkwYWQzYWZlOTdiMjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZhZTg1MjI2YTQyZWZhOGJhMmNjZjM5MTA3N2NiOWYxNGQxZTBlYWY3MDcxOGMyMWFkNjc3MTIzMTE3ZWI2YzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJlZDUxYjA2OGNhOTIzNmY4NzA4ZmEyN2I0ZDM1ZjMyMjYxNGQ3MDU3NDZmODg3ZTRiMTRhZjI5YTQxYjY5NGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYzMDI0MWI2NjUzMThlNTg4ODk4NmZhYzQ5MWY2ZWY1NTA4YjYwMGFlYmM0YjliN2M2NWQzYTM1MzA0MDI1MTMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3bc140f472f3424f9c530846bb853230",
+      "statement": "analyzePublicTrafficData 接收已规范化的行、规则配置和概览，输出报告草稿上下文，不在内部读取配置或发送消息。",
+      "evidence": [
+        {
+          "resource": "repo://src/publicTraffic/analyzePublicTrafficData.ts#L354-L375",
+          "version": "repo-lines-v1:sha256:2e4796fb06106bd55a9dfc96c40dc2422b3e7fb11b10215bf38bae7b1b5e8adf:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI0MTM3ZDU3YjQ1Y2Y1YWJlZTg1NDljYzBiMDJjYWExYzg3YjkwMjQwY2IxMzUwYzkzOWRhOGZmN2E3ODg0MjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlYjcwMjU3NTkzZGEwNmY2ODJhM2RkZGE1NGE5ZDI2MGQ0ZmM1MTRmNjQ1MjM3ZjVjYTc0YjA4ZjhkYTYxYTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIwZTFkNWRiOGM5MjcxNjJiYzU2ZWNjMGFhZmI5NTU2ZjBmOTQyNzQ4Zjc2ZTIyMjQxNzkzZjM1OTAyNDA2MmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZiOTNmNWIzYjNlNTk5ZDE5MDY1MTViNDBjNzI2OWMyZDUwMDE3Mzk0NmRmMDlkMDJhZGE5ODk2MTkwMDA4M2MifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b17acfd85473443cad30afced2689635",
+      "statement": "链接档案在收尾时对多来源 listingState 观测做仲裁并派生 status；delisted 与 gone 都成为 removed，不会进入写操作候选。",
+      "evidence": [
+        {
+          "resource": "repo://AGENT.md#L536-L546",
+          "version": "repo-lines-v1:sha256:e82dd09b5aced4b1c180d5478f11ce475a0881db491567f80a02406ad8f5788b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM3ODM5NWUzY2YwYjI5MWE0Y2FjZWU1NGMyZjg3OTQ1NGY1OTg5NjRjMmU3NDc0ODY3MjFmMWQ4MTJjNTlhMzkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVhMTNiNjUwMGIxNDE5YmJhOWYyNjc3YWNhOTgzOTAxNmI0ZjUzMjY5NzlhZWU4NDE3MjA0YjhjYTJjNTE5NDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZjNDhiZGRiMThhNmY0ODhkZDc0ZmQ3ZjNhNzk4YzdjOGI4MDRjYTAyNzNmZjMwMzc0ZDIzYzhjMTFlZGRmYmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjliMzI5YjM2Mjk2YzE1YzMxM2Y4ZmQ5NzA0MTJkOWUxMmJiMzY0NTNlNzhjMjVkYjNkOTNjZWY2ZDhlNTFkNDUifQ"
+        },
+        {
+          "resource": "repo://src/linkRegistry/buildRegistry.ts#L745-L777",
+          "version": "repo-lines-v1:sha256:718a41e7df84882b9f61d4000a6a557173272caaa57dd5f3a74c993b3b22e363:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY1YmI5OTNiZWNjZWE5MDE5NjQ0ODQxMWVlYzlkYTcxZjU4ZGM1NGJhMWFlNzdhMjE1Njg3Mzk1MGYwNDhhN2EiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY5YWMzYmU1ZTRiZjY5ODBmYzQzNDhiNDA3MjViYWIzZjBhMDI2ZjIyZDk5YjI5NWU3MTEyYTgyNTYyMDVlZDQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU0MmM3OGEwMTYwOTE4MWMzYjU3NTEzNTUzMzlhNmUwNDY2YmIwZmFmZmE0MjVjNDlhMzk5NzNiZjA5YTRmMGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI0NWI0ZjU5NzkyOWJhOGNhMDQ1ZTAwMGZlOTA4ZWE0ZGNlMmMwNDhjYWIzYTFjNDczNWJhYjRkNzlmZTdmN2QifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_70cbccd3eda0463090470a70d285a647",
+      "statement": "同款组经营快照固定 schemaVersion 1、generationId 与 1d/7d/30d 周期，读取必须走严格 reader；非法结构返回 null 而不是降级解析。",
+      "evidence": [
+        {
+          "resource": "repo://src/inventoryStatus/snapshot.ts#L213-L220",
+          "version": "repo-lines-v1:sha256:ca3c0c3fee5c86170dc1725ec884ae6e986fd95a7b7cd7135bbee4f9f0c72799:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGUzNDNiNDMzMmQ4MjFjYmZmOWIzZjE2MDEyZjJkY2Y2MzIxOWYwZGFlY2Y3M2NiOTI1ODBlMTQyZjU4MjkyNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzNlOTE2OWQwYzA1NTQwY2U2OGQ4ODU3ZDBiOTNiNmI5ZWVkNWVkY2UwN2I0YThhZjYxMTk0MWRkZWM4ZGEyNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDRkYTkzOTJhYTg1MTg2MDliOWNiZWI0NzY0NzhmYzc1ODdkMDU4ZDc5YTRlZjg4Mjg0ODdlODlkMmYzZGY2NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2E3ZjI4OGEyYzI3Y2Y2MmZjMjFhMTAyOTRlZjJjZmRiMDIyYmI3OTE3YWQ2NWQ4ZTQyNzQ0MzIyNTYwMWRlNiJ9"
+        },
+        {
+          "resource": "repo://src/inventoryStatus/store.ts#L108-L144",
+          "version": "repo-lines-v1:sha256:be2bf12e99dfaf9b57bc5cfae30ec801d29ee5355ae537c99790dc5f21d90a44:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBkNmRmNmYxMzNmODQ2MTUzNjI3NTNjNThhOGJiNjE4MzMyYmY2NTYwZTQ0MGUzMDBmNmU1YzNhNDViMWZkZjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFiMWJkM2M1MzAyYTM3OTVmN2M5Y2UwZjY1NTBmNjUxZGZjNDcxYTliMDAyNzc3MjZlYjA5ZjA1OWZhNzg4MTciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJiMDQwZTBiN2VlMTBmOWI3ZjE5MTk1MmRlZTYyYThlMDY5NmY4OGVmZWEzZTQ4OTQzOWM5MGI3NTQzNzgxY2MiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQwNDJmNzRmOWIyNjk1NWQ2YWE3OTE5ZTg3MDYxMmU5ZTkyYjIxYTRjYWVlM2UzNzVkMTI2OGExYmI0MzkyZjQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d7395a7aa43a4e0e934c6fca7189baf0",
+      "statement": "租赁改价预览读取 SaaS 当前值并生成审计任务与回滚文件；执行阶段遇到审计不完整或审计错误会直接拒绝，不进入 apply。",
+      "evidence": [
+        {
+          "resource": "repo://src/feishuBot/rentalPrice.ts#L2071-L2100",
+          "version": "repo-lines-v1:sha256:1bca2f9c875ea5b0c96333acf6ac05268537d828b4008ca0f27963fb267827ae:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc3ZDJhYzM2YjYzZjhhOGFiOWUyY2QwMTVmNTlkZWQxMmM4N2QwODc2MmYwMmMyNjFmMjZlMzZiOGMwNWU0YzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNhYzVlZGY5NzA2M2MyY2FkNTA1MDg1N2RmNjQ4ZGRiYmVlY2FiMzdmMzA1M2U4NzU3NDc1NDI4ZTBjZWVlNTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNlMWY2NDliMjBmYjIxODIwYThhZDk4ZjkxM2NmZTNkMDdjN2Q5NGY2NWI1OTdmM2NmMWMyZGFmMDRiZmRjZDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUzNWMwZmZhODQxMWExOTU2NTcwZjBlYTM1NmUwZTFmOTFkZjgyYzEzZDFmMDBjYzU0Njg3OGRkNGFiNmUxOWUifQ"
+        },
+        {
+          "resource": "repo://src/feishuBot/rentalPrice.ts#L2105-L2175",
+          "version": "repo-lines-v1:sha256:67fa9fac2afe88aff026c67bb8383d4fa26f175d7b61f655a653fcaa5f8dcf91:eyJzZWxlY3RlZExpbmVDb3VudCI6NzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmNDk1Nzc2ZDI4Nzk3ZDRiNjBkZGI5NmFkZDhjNTU0NGQ4OTY3NGY3YzdhMjllYzFmZGJhMjdjOWM5ZDQyYTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA4MmQ2ZmY0OTExMWJiYjRmNjRiM2I1M2ZmOTU2MDhhYWJlMmIxNDAzYjNkZjI0NWMwYjBjNWE3YzQyZTYwMzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFmMTE0MDkwNjE1MmI5ZmI3N2U2Yzg2YWZlZjk1ZjExYzdiZWE2OGUzMTI1ZGQ0ZjFlZGU3YjVkMDI0MTY1MjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNlNmM1MmVlNWRhZjkzZTQyZDNiYjRkYjkwZmVjZWZhM2U2NzUyYzhmZTFmNTg1MjM1NGI0MWEzNmJkNTUwMDUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_60f45ae19fc445768088e5022c560eb0",
+      "statement": "租赁改价执行按 apply、submit、readback verify 串行推进，submit 携带 expectedProductId；分片计划在全部 chunk 成功后再整品回读交叉校验。",
+      "evidence": [
+        {
+          "resource": "repo://src/feishuBot/rentalPrice.ts#L2295-L2330",
+          "version": "repo-lines-v1:sha256:e8f131660dafa68ff2bf6bc8722813e890cc95d0f3d5ec9a8da5559f4f8d0919:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFjYzllZDY3ZmM2ZjZmZmJjODUyY2NjNDk0NTdmYjU2ODgwZjc2ZTZjYmY4OGNkMzk4NzUyODdjZGM2MzBiMjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRkMWVjNmUzYmNjYzJkNGI4NGVmYTU1MTQxZjk2Yjg5ZDljYWI0OGI4NzAxNjg5MDRjOWJhYTM0OWEwN2ZiMjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVjNmE4NDU4MWY5YjJhYWMwYzY2NGY0OTRiMjZiZTcwN2I3Y2U1Nzg5NjU1NjgxMTZlOTUzN2I2NGVjNTA4MTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNjMmZmYzliY2RmOTZmMDQ5NTkyZWUzZTk3MzllYzMzNWNkODQ1ZjlkMWQ0ZjkyZjUzMDY3OTA5M2U0YTliYzgifQ"
+        },
+        {
+          "resource": "repo://src/feishuBot/rentalPrice.ts#L2417-L2548",
+          "version": "repo-lines-v1:sha256:fbc488a6a17b57d8f20a0156d3bd82ab34ce6d4c955c8e15f6ccaf06ae13e99c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMyLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJkYTU2NTE5ODc3OGE0ZmM5NjJmNmQ4OGE1NTA2YjFmZTZiNjZmYzNjMjQ4YzRiZGIzMTY3Y2M0MDRiNjUxNjBhIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIzODJlMDgxY2MxM2FkYTQ3N2QxN2FiNGI5MjVhYjdjZTQ2NDY1ZTI2ZDVjMTc4MmZjNzkwODUwYjdjMGNhZTQ3IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI2NzMzZTRjMDVkYTdhODQzYjZmMDYxMzUwM2U4Nzc0Nzk3ZjUyNDdmYWM2Y2FjZTA3MjMzZDI1OTMwMWYyNDY3IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI1OTM3MzU1ZDY1NTA3NmY5ZDI1ZTljZWEwMGU4ODkwNmY2ZjkwOWQ5MWU2MWJiOTJkYjM1ZDdlNWMwYjQ1ZDI5In0"
+        }
+      ]
+    },
+    {
+      "id": "claim_49f6b3f5c56f48afa768846f96cc5c00",
+      "statement": "集中审计只覆盖显式选定的 11 个 Bot 工具，本地按日写入 audit JSONL、retry queue、isolate 和 replay lease 四类产物。",
+      "evidence": [
+        {
+          "resource": "repo://src/audit/config.ts#L5-L19",
+          "version": "repo-lines-v1:sha256:fbffa61b4ac55c68698b2207b7839c7c914c4cdab72350f1613c0b5d6de2a055:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjViZDg2OGZkMWI5ZTA1ODJmODE5NjQ0NzhjNDA2NmJhMGRlZWYzZjZhMmRkYWY4ZDNhNzM2NTU5YjQ2NjM5Y2EiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4YzQxODBkZWFmNWNhZTg2NDc1MDk3MjRhMTg4YzlhZjIzMTk4OGEzYWNiOWQwOGNmM2E1NmQwN2ZjZDUwYWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUzYzJkMTdjYzYyNTQ5OWUzOTY5NzQ2ZGJiYzU1Nzg1NjBkNjlmZTBjNDMzYTUxNjJjMzQyODMzZWMwYzkwZjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQwNTY2NDM4MTMyZjEyZGQ3YzE2Yjg2ZGY1ODAwNDQwMDFmYjQ4NTVhMWVmZjQzNDE0NGZjODE4MjEzNGYzZmQifQ"
+        },
+        {
+          "resource": "repo://src/audit/storage.ts#L118-L132",
+          "version": "repo-lines-v1:sha256:f764dabf1ecdc187658462f3a4a46eb89540e9d30101eff08e7f19d5126f2572:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJmZmFiYzNiMzEzYzBkYTc5NTE4MWM2MzIzMzVmNWU3MDkxNzQxY2U5NTI2YzMxMWQ0NTNhOTQ0ZDI1YmEzMzgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRlMzYxYWNiNDk5ODY2YTI1MjQ5YTFjMWM5NTNiNWMzMGNkYjBkNDVkMTI5MjExYWY0ZTJlYmU4MWI4MjcwYWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgyMGI1ZTJiNDhkNmFkNWYwMzFjNDRiMDJkOTc0NzAwYjU5MjlkNzEwZWY0NmQ5M2NkMDBhNjc1ZmQzZTc2MmIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_dc9471f9b00c4dc1b0e767c881336f02",
+      "statement": "规范审计 trace 顺序为 run.start、agent.start、tool.start、tool.end/tool.error、agent.end、run.final_result，工具 span 由 audit logger 的 start/end/error 写入。",
+      "evidence": [
+        {
+          "resource": "repo://AGENT.md#L492-L506",
+          "version": "repo-lines-v1:sha256:0d439c51223807fe7d36a50dc5e148db7cb120814b2c855a6edcc6ca0d50cccc:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUwY2U4NGI1MmJkY2M0ZGEwOWRjYTE3M2E0YjhkMjEwOGYxNGM0ZDA5MDdiMzc1ODZhNjFiNjU2ZjU3Y2RkMmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU0YWFkY2YzZmE5YmM3NzRmMjVmYmE5YWUxOGJjY2U3NGY3MWUxMzI5ZjgwMGFmMWEwZTY2MjY4OTY1ZjQ2ZTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMxM2IxODVjMjVhMDg4YTExZmMwZjQ3MGFiZDQ1YjU2NmQ3ZTFkMWY3ZTAyZTMwMDBmOGFiY2NiYjhlYzkwOWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAxNTVmNmM0YjY0NGFkOTE4ZmRiYzgyOGJlMDlhZTY4MDBlMmY5MjJkOWU4ZmIxNzEzYmJlZDRjODBmYTMyNmYifQ"
+        },
+        {
+          "resource": "repo://src/audit/auditLogger.ts#L218-L262",
+          "version": "repo-lines-v1:sha256:e2c54d13fce96b4fae1676b3ed14dd9fd7021be1c28174188140aea241e7a344:eyJzZWxlY3RlZExpbmVDb3VudCI6NDUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNhNDk4ZWNlNTFlZTNkNTNjZGQwYTg2ZTAzMjczNGQyMjQ1YjYzZmJhOWZmNjNkOWI0ZGIwNjAwOGFkMjI1NDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcxMzQ1MTgwMTA1YjBjNjZhNzdkYWQ1MWJiMzc5MDFhMzczMmM5NjU0YmE0ZGUzOTgxZjgxZTE4MTc1MjQ4YmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ4MzQ4ZWM2ZmUyYzYzMGM1ZmI4NGQzNDg3YWU1NmYxMTJjNzZhZjFkNjZlNTg2MWJmYTAyYTAxZWUwNDJmODgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUyNGNmYTY3MDQ0NWY2YTNhY2RjMzRmMmU1YTBiYzVhMmQ1NGIzMTlmNmNhZmU0MGE3ZDY2MDk5ZTRkMWY2ZTMifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-19T17:52:54.740Z"
+  }
+}

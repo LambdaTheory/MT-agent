@@ -893,6 +893,8 @@ Audit Logger 变量由运行时配置使用；不要据此声称 `.env.example` 
 | 文件 | 用途 |
 |---|---|
 | `README.md` | 对外项目总览、安装、环境配置、常用命令 |
+| `docs/adr/README.md` | 架构决策记录索引与约定；改架构、契约或安全边界前先读 |
+| `openwiki/quickstart.md` | 生成式仓库证据索引入口；按任务导航到运行时、数据流、部署与外部依赖 |
 | `docs/worktree-governance.md` | **开发前必读**：master/worktree 规则与历史现场说明 |
 | `docs/llm-agent-runtime.md` | LLM planner、confirmation、continuation 的运行时规则 |
 | `docs/agent-command-corpus-template.md` | Agent 命令语料与预期工具参数模板 |

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:fa720d74d97b27ddf36eae96e42bd8884c29d39e759e7af1e76a8b4d80de84d4",
+  "claims": [
+    {
+      "id": "claim_8126e40b2b6f4f48899630bcf10787ac",
+      "statement": "MT-agent 是以数据分析、报表、提醒、只读查询和人工确认后半自动执行为主的运营 Agent 基座，不是无人值守的全自动改价、下架或复制商品执行器。",
+      "evidence": [
+        {
+          "resource": "repo://AGENT.md#L21-L30",
+          "version": "repo-lines-v1:sha256:37744b9a4b47e1928c78740c167a1465b42d1777534ed50c6dc1c27ac3588a46:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdiN2MzNTRhYTcxNjFjNjc1MDg3YjUyYmUwYzc1YmRhYzNiYTQyYzFmYmZmNTc0ZTMwOTA1ZWFjOTFmMTcyNGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRkNDY1NzI0OWRjYjk4OGYzNDZmNTA3NzZlOTQ4NmI4OTJmMjhmYjQ1ZmJhYTRlYzAyZDhmMGY1YWM4YWNjMzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjljNGFiNTE0OGNiNTYxNzI0ZGU0MDNlY2E5NGVmYjBkMzY5MTliNTQyMjZlOWRhNDRlZmVkN2JkNjQxOWU3ZjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU1ZmUwZTFkYTcyZTFiOGY1N2JiNGVhNzI5YzkwMzM2NDA2NDM2ZWYxMjBjMWFlZDI2YjM5ZjBjNzcyMDBiM2MifQ"
+        },
+        {
+          "resource": "repo://README.md#L1-L5",
+          "version": "repo-lines-v1:sha256:87ca0246f50bc6124846ab33a3aad235216495ccba9dbfdcba2d40fc2be13918:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTA5NTVhNTE5NmVhZDJiYjQ4NWNiMjM5ZmM0OTkwYTMxYzc4YTkxM2YxYTgzM2E4YmY0MTdiMTY1ZDFkNzZiOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDQzY2UyYjljYmE4YmM1MTVmY2M5NThhMDhkN2IwMjdjMGQzOWIwMjQyMmMzZjE1ZWMxOGMyZjU1YWU4OWU4YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2FlMmNiOWQ3ZWZmYzcwYzk3MjE2ZWRmODFkMTEyNmZhYzBkYjEwODExY2Y2ZDQzNzZhOTE3OWMwMDg0N2VkNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_aef63721ed9c479ca3530b9bdb5cf6f0",
+      "statement": "仓库当前主线能力包括公域日报、商品 ID 映射、新品池与链接生命周期、飞书通知与 Bot、LLM 规划、活动自动化、关单信息、链接档案、租赁改价和 vendored 租赁技能。",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L9-L21",
+          "version": "repo-lines-v1:sha256:4a3f912e387f069e740b55aefdc0b8f23a9964f57fac4f2231187150d0becafc:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM2MTFlZGJiMGQxNDJkYjcyZTgxZTZiNTIxMzgyYWYzMGMwZDdkMmUxNTIxNGRhZWYzMmJjMmEwMmUyZjc0ODkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVmMmNlOTAxNGQzY2UxODg4M2IzNWZkNzNiNGQxYzczYTc5MmFkYzA1MjlkNWNjMjU3NWI5ZGI5ZDRmYjQ3NzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNhZTJjYjlkN2VmZmM3MGM5NzIxNmVkZjgxZDExMjZmYWMwZGIxMDgxMWNmNmQ0Mzc2YTkxNzljMDA4NDdlZDQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRjYmM5M2Y5MzA4MzIxYWU4ZTkwYWFmZTliMjAxMGE1NTEyNDhiOWYwMjZmZTk5YzZhODc1NDI5YzE4OWVjMmQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_98acc078c0854ffab3bd16bdbae66fc7",
+      "statement": "AGENT.md 第 9 节维护必读文档索引，包含 AGENT.md、README.md、docs/adr、openwiki、worktree 规则、LLM 运行时、审计、交付与设计文档。",
+      "evidence": [
+        {
+          "resource": "repo://AGENT.md#L891-L911",
+          "version": "repo-lines-v1:sha256:d823deddcf6d0863052a071178da72f4790a16744d2e70e29b4e31765e1a5a55:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgxMWM2YzMzZDZmMmM1ZmQxOWVhZDkxMzQ1MDQ1Nzc5NjY5YTFmYWI5MDFjMzQwMDE2MTk4NGJjNGQ4MTA1YzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxOTRlYjY1ZTliNWUxNzA5ZjQ0NjFiM2RjYzUzODA5N2MzZTBkMjQ1MTg5YjUyZjAwMTk3MDUzYjZiMTk2ZTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgzZTBkZWY4NzU1MDBhNGNkZDJmZjE5ZmY4NzE4ZWY3MjBlMWY3YjE0OWExNDRiNmJiMWQ3ZDI0MTZiZmUzODciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgzZTBkZWY4NzU1MDBhNGNkZDJmZjE5ZmY4NzE4ZWY3MjBlMWY3YjE0OWExNDRiNmJiMWQ3ZDI0MTZiZmUzODcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_994de538c83043b091f106fd65e246e6",
+      "statement": "阶段性审计文档只用于理解历史决策和剩余运行边界，当前实现以代码、测试和 AGENT.md 为准。",
+      "evidence": [
+        {
+          "resource": "repo://AGENT.md#L5-L5",
+          "version": "repo-lines-v1:sha256:be2824cbb51d31f5a3aaf4a481610c4ce5d5a7c57a4f323244852a4dc1783fc1:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmUyODI0Y2JiNTFkMzFmNWEzYWFmNGE0ODE2MTBjNGNlNWQ1YTdjNTdhNGYzMjMyNDQ4NTJhNGRjMTc4M2ZjMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmUyODI0Y2JiNTFkMzFmNWEzYWFmNGE0ODE2MTBjNGNlNWQ1YTdjNTdhNGYzMjMyNDQ4NTJhNGRjMTc4M2ZjMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWE4ZjA2Y2I5YTM0Nzk5M2UzYWIzZDkzYmUzODk3OTFlOWM5NGNlYTM5ZWU1ZWZiMmRkYTQ2NmQ3OWMzNjZhYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODNlMGRlZjg3NTUwMGE0Y2RkMmZmMTlmZjg3MThlZjcyMGUxZjdiMTQ5YTE0NGI2YmIxZDdkMjQxNmJmZTM4NyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b6b5e92e7bd84d38b32b5fa33866cff6",
+      "statement": "docs/adr 当前有 0000 到 0005 六条 proposed 决策，覆盖 MADR 采用、架构边界、关键数据流、部署运行、外部依赖和文档/OpenWiki 治理。",
+      "evidence": [
+        {
+          "resource": "repo://docs/adr/README.md#L28-L37",
+          "version": "repo-lines-v1:sha256:0377419e041c7f947cbb5a8ee39feb68dc3c1df34aa3cac52f82d9c668c8bfd3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdmMGMwYmMzN2IwM2MxZDYxYjEyMDRiN2QxMjQ3YWNmMDRlYzViMGI4YTViYTRmM2Y1MWYwOGIyZTAwODk0NTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI5OGU4YTllZmE5NTRiNTgxNzA2NDFhYWVhMWU0NDRmOGNmMDQ4MTExODVlMzhhNjRiZGZjYzFjZGFmNWI3OTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM5ODljOTg4MTNhMjA4MTNhNWI3NzI0NDVjZjIyNjMzNzJkN2QzODc3NDBkNTQ2ZGNlNGQ1Y2IwY2NkMDNmYTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIyNTIwYjYyODQ0OTMwOThjYTRhZjQwNzhlNzlkMTk3YjZiMWZhMjc3NmU5ODRiYWMxNmEyY2UwNGEyNmIxODkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_441871161c24471bae9ece1ca2fce820",
+      "statement": "MT-agent 与 MT-agent-pi 是两个独立仓库，分别维护 AGENT.md、docs/adr 和 openwiki，不得把两仓文档或决策合并。",
+      "evidence": [
+        {
+          "resource": "repo://docs/adr/0005-docs-and-openwiki-governance.md#L13-L13",
+          "version": "repo-lines-v1:sha256:3c4aba4e54213d899bbb43df91bb16d61db890ed72a58f82ba0ac802fd2b77e9:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2M0YWJhNGU1NDIxM2Q4OTliYmI0M2RmOTFiYjE2ZDYxZGI4OTBlZDcyYTU4ZjgyYmEwYWM4MDJmZDJiNzdlOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2M0YWJhNGU1NDIxM2Q4OTliYmI0M2RmOTFiYjE2ZDYxZGI4OTBlZDcyYTU4ZjgyYmEwYWM4MDJmZDJiNzdlOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGIyZTQxNWU3Yjg0ZjMwOGFlMTBlYTZhNmI3MGI1MDU4ODQ4NmEyMjM2MGQyYWQ0NWEwMjllOTdhMjU0MDM3NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDgxZDA5MWM3NDMwMzgzOWJmNjhlMGIwMGQ0MmMwMWMzZTAwNWU4YjdjNjFlZjY0OGNhZGM3Y2M0YzFhYWIzZSJ9"
+        },
+        {
+          "resource": "repo://docs/adr/0005-docs-and-openwiki-governance.md#L40-L40",
+          "version": "repo-lines-v1:sha256:8d7a468784d4570676c4f23ff0f6b95094a9465d728b930657aada8d48e376d4:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGQ3YTQ2ODc4NGQ0NTcwNjc2YzRmMjNmZjBmNmI5NTA5NGE5NDY1ZDcyOGI5MzA2NTdhYWRhOGQ0OGUzNzZkNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGQ3YTQ2ODc4NGQ0NTcwNjc2YzRmMjNmZjBmNmI5NTA5NGE5NDY1ZDcyOGI5MzA2NTdhYWRhOGQ0OGUzNzZkNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTcwMjJjMmEyNmNmYjI2ZjAwYmZhMmIxYjc1MTZlNzhhMTc1M2VmNzM0NGYyYjk3ZDQyZmRjZWE4MGNmZWM0NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjNhNzZmNWU5NDQzNzU1NDU5ZjViMjE0YzIwOTU4MTNiNGUyYTNmMTkzZTkzZWZjNDM5ZTdhOGVmZjIxZTRkMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_e3c3a746add747eb9164edb2b44ba583",
+      "statement": "OpenWiki 是生成式仓库证据索引，不要求在任务开始时预加载；使用检索工具按需查询，不手改生成页面、claims 或控制区块。",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L9-L24",
+          "version": "repo-lines-v1:sha256:3f65427f27766385406120665601b3866f854937467101977cfcd5ab695bd575:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVmMTgwZjljMTI2OTAzYmNjMzMxYWE5NTQ1NmU0OTQ0NGE3ZDRkMDExZThhMmE4M2Y1ZGM4NzAyMzkxODEyZDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA5Zjc4NzE0ODkzYWE3Nzk0MmNlYTFjNGEyZTAyMzFkYmI3ZmEyYTQxYTcwYzgxNDYwYTNjNjc1NjJkYTNhYWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNmODg4MDJkOTFmODMzYTkxZWU3YzdhYjk5OTU4OGQwNTM2OTI3MmYyYTZlOTNmOWVjNjBmMjdiODBhYTZhMzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_eac0224fe989452c9574dcd3d00ebba6",
+      "statement": "基础验证命令是 npm run build 和 npx vitest run --dir tests，且应限定根 tests 目录避免误扫历史 worktree 测试。",
+      "evidence": [
+        {
+          "resource": "repo://AGENT.md#L802-L813",
+          "version": "repo-lines-v1:sha256:9ab2b189ddbe99a2eff65b339eca7edd12e5da73a24dbd8fa0f330152211ee56:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk4YTE4NDM5NTgzNzQwYjc3MjEyNDYwMDgzMDVhYTcyMTdiMGEyMTZkZGU2OWMzYjMyNDQzYmQzNTYxMTkxNGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNkNzkxY2ZjMzA1YjY2OGRhMDY5YTI1NTdkYzZjYTY0NjFkNDMwZjZmNDUwMWY2OTk4ODFkNDhhNTA2YjRmNjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgzZTBkZWY4NzU1MDBhNGNkZDJmZjE5ZmY4NzE4ZWY3MjBlMWY3YjE0OWExNDRiNmJiMWQ3ZDI0MTZiZmUzODciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ3N2RhOTI5MzM4MDJhYjQxY2Q1NWJkNTU4OTVlOGVlZTkzODE5MGI3MTRhMTJiMGFhOGM0YTkwODkyODdjYzkifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-19T18:25:30.771Z"
+  }
+}

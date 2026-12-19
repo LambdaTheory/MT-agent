@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/architecture/data-flows.md": {
+      "gitHead": "5741f8c216a5caf2254a0f497b85e4cf5470701b",
+      "sourceFingerprint": "sha256:63ac69989764f208fd9f34ab0179650930caeee1946f5912ae56d055b90a91eb",
+      "pageVersion": "sha256:1fd0b82afaa00e87d97a90027838f8eae6d7c670889f1035c63c4e0a2fec09fa",
+      "completedBy": "claude-code",
+      "completedRunId": "656558dd-7f9d-4001-8272-095d0b22fe07"
+    },
+    "/openwiki/architecture/runtime.md": {
+      "gitHead": "5741f8c216a5caf2254a0f497b85e4cf5470701b",
+      "sourceFingerprint": "sha256:63ac69989764f208fd9f34ab0179650930caeee1946f5912ae56d055b90a91eb",
+      "pageVersion": "sha256:eaee127678b4fd896da945329a9c2af989e1e41b9ba314f2239ad2c9a501294f",
+      "completedBy": "claude-code",
+      "completedRunId": "656558dd-7f9d-4001-8272-095d0b22fe07"
+    },
+    "/openwiki/integrations/external-dependencies.md": {
+      "gitHead": "5741f8c216a5caf2254a0f497b85e4cf5470701b",
+      "sourceFingerprint": "sha256:63ac69989764f208fd9f34ab0179650930caeee1946f5912ae56d055b90a91eb",
+      "pageVersion": "sha256:ae2763f8f53d27c5cab72eea9188b2ee36eeb20ad608bddb8178808640003bd3",
+      "completedBy": "claude-code",
+      "completedRunId": "656558dd-7f9d-4001-8272-095d0b22fe07"
+    },
+    "/openwiki/operations/deployment.md": {
+      "gitHead": "5741f8c216a5caf2254a0f497b85e4cf5470701b",
+      "sourceFingerprint": "sha256:63ac69989764f208fd9f34ab0179650930caeee1946f5912ae56d055b90a91eb",
+      "pageVersion": "sha256:f65f110fb157fc94483d94ec84a57f4ae587aaa972ab86d2ce495c62d4e93414",
+      "completedBy": "claude-code",
+      "completedRunId": "656558dd-7f9d-4001-8272-095d0b22fe07"
+    },
+    "/openwiki/operations/verification.md": {
+      "gitHead": "5741f8c216a5caf2254a0f497b85e4cf5470701b",
+      "sourceFingerprint": "sha256:63ac69989764f208fd9f34ab0179650930caeee1946f5912ae56d055b90a91eb",
+      "pageVersion": "sha256:af40e9c4fdd384621e54cdf05c8ee03f71e2c9454104125ced47886aa7783c8d",
+      "completedBy": "claude-code",
+      "completedRunId": "656558dd-7f9d-4001-8272-095d0b22fe07"
+    },
+    "/openwiki/quickstart.md": {
+      "pageVersion": "sha256:fa720d74d97b27ddf36eae96e42bd8884c29d39e759e7af1e76a8b4d80de84d4",
+      "completedBy": "claude-code",
+      "completedRunId": "3aac828c-bb45-4f00-a826-5733caf5e3e1",
+      "gitHead": "5741f8c216a5caf2254a0f497b85e4cf5470701b",
+      "sourceFingerprint": "sha256:596a342c9d1b6f121f578f2e1135febafd5be4b5d30ea06641f66b6a2281b204"
+    }
+  }
+}
