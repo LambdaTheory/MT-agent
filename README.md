@@ -493,6 +493,7 @@ npm test
 
 ## 12. 相关文档
 
+- [docs/README.md](docs/README.md)（文档索引与项目记忆归属）
 - [docs/llm-agent-runtime.md](docs/llm-agent-runtime.md)
 - [docs/feishu-bot-readonly-command-agent-merge-handoff.md](docs/feishu-bot-readonly-command-agent-merge-handoff.md)
 - [docs/delivery/goods-manager-new-products-v2.md](docs/delivery/goods-manager-new-products-v2.md)
